@@ -3,10 +3,38 @@
     <title>Piedras y cuentas</title>
     <link href="https://cristinaruizbana.github.io/Piedras-y-cuentas/feed.xml" rel="self" />
     <link href="https://cristinaruizbana.github.io/Piedras-y-cuentas" />
-    <updated>1970-01-01T01:00:00+01:00</updated>
+    <updated>2026-12-22T20:38:35+01:00</updated>
     <author>
         <name>Cristina Ruiz</name>
     </author>
     <id>https://cristinaruizbana.github.io/Piedras-y-cuentas</id>
 
+    <entry>
+        <title>Hello there </title>
+        <author>
+            <name>Cristina Ruiz</name>
+        </author>
+        <link href="https://cristinaruizbana.github.io/Piedras-y-cuentas/hello-there/"/>
+        <id>https://cristinaruizbana.github.io/Piedras-y-cuentas/hello-there/</id>
+
+        <updated>2026-12-22T18:33:57+01:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Here is a trial post, just for YI
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+  <p>
+    Here is a trial post, just for YI
+  </p>
+
+    <figure class="post__image post__image--center">
+      <img loading="lazy" src="https://cristinaruizbana.github.io/Piedras-y-cuentas/media/posts/6/2026-12-15-23.06.31.jpg" height="1681" width="1261" alt=""  sizes="(min-width: 1500px) calc(7.87vw + 610px), (min-width: 900px) calc(44.48vw + 68px), (min-width: 780px) calc(8vw + 604px), calc(84.35vw + 23px)" srcset="https://cristinaruizbana.github.io/Piedras-y-cuentas/media/posts/6/responsive/2026-12-15-23.06.31-xs.jpg 300w ,https://cristinaruizbana.github.io/Piedras-y-cuentas/media/posts/6/responsive/2026-12-15-23.06.31-sm.jpg 480w ,https://cristinaruizbana.github.io/Piedras-y-cuentas/media/posts/6/responsive/2026-12-15-23.06.31-md.jpg 768w">
+      
+    </figure>
+            ]]>
+        </content>
+    </entry>
 </feed>
